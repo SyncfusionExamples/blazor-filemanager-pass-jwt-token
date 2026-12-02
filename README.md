@@ -42,16 +42,22 @@ Ensure the following requirements are met before running this project:
 
 **Visual Studio Code**
 
-1. Open the repository folder.
-2. Navigate to the project directory.
+1. Open the cloned repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Ensure you are in the repository root directory, where the `TwtTokenSample.csproj` file is located.
+4. Restore project dependencies:
 
 ```bash
-cd JwtTokenSample
 dotnet restore
+```
+
+5. Run the application:
+
+```bash
 dotnet run
 ```
 
-3. Open the URL displayed in the terminal after the application starts.
+6. Open the URL displayed in the terminal after the application starts.
 
 ## Usage
 
