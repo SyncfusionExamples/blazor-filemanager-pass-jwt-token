@@ -76,12 +76,12 @@ namespace TwtTokenSample.Controllers
 
         // uploads the file(s) into a specified path
         [Route("Upload")]
-        public IActionResult Upload(string path, IList<IFormFile> uploadFiles, string action, string data)
+        public IActionResult Upload(string path, long size, IList<IFormFile> uploadFiles, string action, string data)
         {
             var root = HttpContext.Request.Headers["Authorization"].ToString().Split(',')[0];
             this.operation.RootFolder(this.basePath + "\\" + this.root + "\\" + root);
             FileManagerResponse uploadResponse;
-            uploadResponse = operation.Upload(path, uploadFiles, action, null);
+            uploadResponse = operation.Upload(path, uploadFiles, action, size, null);
             if (uploadResponse.Error != null)
             {
                 Response.Clear();
